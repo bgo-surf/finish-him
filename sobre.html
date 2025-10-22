@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre - Metasploit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+
+  <!-- Banner -->
+  <section class="banner">
+    <div class="logo-container">
+      <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <!-- seu SVG do logo -->
+          <defs>
+                    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:var(--accent-color);stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:var(--accent-hover);stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="none" stroke="url(#logoGradient)" stroke-width="3"/>
+                <polygon points="30,25 70,25 85,50 70,75 30,75 15,50" fill="url(#logoGradient)" opacity="0.8"/>
+                <circle cx="50" cy="50" r="15" fill="var(--bg-primary)" stroke="url(#logoGradient)" stroke-width="2"/>
+                <text x="50" y="55" text-anchor="middle" fill="var(--accent-color)" font-size="12" font-weight="bold">M</text>
+      </svg>
+    </div>
+    <h1 class="banner-title">METASPLOIT</h1>
+    <p class="banner-subtitle">Segurança e Tecnologia Avançada</p>
+  </section>
+
+   
+  
+ 
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Meta<span>sploit</span></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html" class="active">Sobre</a></li>
+        <li><a href="curso.html">Curso</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()">🌓 Tema</button>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="page-title">Sobre Nós</h2>
+    <div style="max-width:800px;margin:0 auto;text-align:center;">
+      <p style="font-size:1.1rem;line-height:1.8;margin-bottom:2rem;color:var(--text-secondary);">
+        Somos especialistas em segurança digital e desenvolvimento de ferramentas avançadas. 
+        Nossa missão é fornecer soluções robustas e confiáveis para profissionais de segurança.
+      </p>
+      <div style="background:var(--bg-secondary);padding:3rem;border-radius:15px;border:1px solid var(--border-color);margin-top:2rem;">
+        <h3 style="color:var(--accent-color);margin-bottom:1.5rem;">Nossa Expertise</h3>
+        <ul style="list-style:none;text-align:left;">
+          <li>✅ Testes de Penetração</li>
+          <li>✅ Análise de Vulnerabilidades</li>
+          <li>✅ Desenvolvimento de Exploits</li>
+          <li>✅ Consultoria em Segurança</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><a href="#" onclick="scrollToTop()">Voltar ao início</a></p>
+    <p>Todos os direitos reservados &copy; 2024 - Metasploit</p>
+
+     <h3>TRABALHO: PROJETO_SOFTWARE - 4º Semestre — 2025
+      <br>TADs - Analise e Desenvolvimento de Sistemas</h3></br>
+
+      <h3>Diego Santos, Adilson Pedrosa , Felipe Gavia.</h3>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
